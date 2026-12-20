@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מסלול הניהול של מקדונלד׳ס | גדי פוליטי</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --accent:#b5284f;
+    --mint:#c9f1ee;
+    --ink:#1a1a1a;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:#ffffff;
+    color:var(--ink);
+    font-family:'Open Sans', Arial, sans-serif;
+    font-weight:500;
+  }
+  img{max-width:100%; height:auto; display:block;}
+
+  header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:.8rem 1rem;
+    padding:1.6rem clamp(1.2rem,4vw,3.5rem);
+  }
+  header .logo{flex-shrink:0;}
+  header .logo img{height:134px; width:auto; max-width:none;}
+
+  nav ul{
+    display:flex;
+    flex-wrap:wrap;
+    gap:clamp(1.4rem,3vw,2.6rem);
+    list-style:none;
+    margin-top:25px;
+  }
+  nav a{
+    color:var(--ink);
+    text-decoration:none;
+    font-size:1.05rem;
+    white-space:nowrap;
+  }
+  nav a:hover{color:var(--accent);}
+
+  @media (max-width:600px){
+    header{
+      flex-direction:column;
+      gap:.8rem;
+    }
+    header .logo{
+      order:1;
+      margin-right:auto;
+    }
+    header .logo img{
+      height:auto;
+      width:min(338px, calc(100vw - 3rem));
+    }
+    header nav{
+      order:2;
+      align-self:center;
+    }
+    nav ul{margin-top:0;}
+  }
+
+  .work{
+    padding:clamp(1rem,3vw,2rem) clamp(1.2rem,4vw,3.5rem) clamp(4rem,10vw,6rem);
+  }
+  .back-link{
+    display:inline-flex;
+    align-items:center;
+    gap:.5rem;
+    margin-bottom:1.6rem;
+    color:var(--accent);
+    text-decoration:none;
+    font-size:1.05rem;
+  }
+  .back-link:hover{text-decoration:underline;}
+  .work-layout{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:2rem;
+    align-items:start;
+  }
+  @media (min-width:900px){
+    .work-layout{
+      grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);
+      gap:3rem;
+    }
+  }
+  .work-image{
+    min-width:0;
+    box-shadow:26px 26px 46px rgba(0,0,0,.3);
+  }
+  .work-text{
+    min-width:0;
+  }
+  .work-text h1{
+    font-size:clamp(1.8rem,3.2vw,2.4rem);
+    color:var(--accent);
+    font-weight:500;
+    line-height:1.25;
+    margin-bottom:1.2rem;
+  }
+  .work-text p{
+    font-size:1.1rem;
+    line-height:1.8;
+  }
+
+  /* ===== התאמות נגישות (ת"י 5568 / WCAG 2.0 AA) ===== */
+  .skip-link{
+    position:absolute;
+    right:-9999px;
+    top:0;
+    z-index:100;
+    background:var(--accent);
+    color:#fff;
+    padding:.85rem 1.4rem;
+    font-size:1rem;
+    text-decoration:none;
+    border-radius:0 0 8px 8px;
+  }
+  .skip-link:focus{right:1rem;}
+
+  :focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:3px;
+  }
+
+  .visually-hidden{
+    position:absolute !important;
+    width:1px; height:1px;
+    margin:-1px; padding:0;
+    overflow:hidden;
+    clip:rect(0 0 0 0);
+    clip-path:inset(50%);
+    white-space:nowrap;
+    border:0;
+  }
+  .site-footer{
+    text-align:center;
+    padding:2rem 1.2rem clamp(2rem,5vw,3rem);
+    border-top:1px solid #e5e5e5;
+    margin-top:2rem;
+  }
+  .site-footer a{
+    color:var(--ink);
+    font-size:.95rem;
+    text-decoration:none;
+  }
+  .site-footer a:hover{color:var(--accent);}
+</style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">דלג לתוכן הראשי</a>
+
+  <header id="top">
+    <nav aria-label="ניווט ראשי">
+      <ul>
+        <li><a href="about.html">אודות</a></li>
+        <li><a href="works.html">עבודות</a></li>
+        <li><a href="contact.html">צור קשר</a></li>
+      </ul>
+    </nav>
+    <div class="logo">
+      <a href="index.html"><img src="Gadi_Politi_Logo.png" alt="גדי פוליטי — חזרה לדף הבית"></a>
+    </div>
+  </header>
+
+  <main id="main">
+  <section class="work">
+    <a class="back-link" href="advertising.html"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="10 6 16 12 10 18"/><line x1="12" y1="12" x2="5" y2="12"/></svg><span>חזרה לפרסום</span></a>
+
+    <div class="work-layout">
+      <div class="work-image"><img src="Adv_05.jpg" alt="מודעת גיוס למסלול הניהול של מקדונלד׳ס: מכונית פיאט צהובה על רקע אדום עם הכיתוב ״פתאום אבא שלך מבקש את המפתחות״" width="1500" height="1150"></div>
+      <div class="work-text">
+        <h1>מסלול הניהול של מקדונלד׳ס</h1>
+        <p>מסלול הניהול של מקדונלד׳ס ממותג אחרת ממסלולי הקריירה האחרים. הפנייה לצעירים אחרי צבא, בוגרים יותר, כאלה שיתכן שעדיין גרים עם ההורים. מעבר לשכר ולתנאי מנהלים, נותנים להם גם רכב צמוד ותשלום על ההוצאות שלו. הפרסום נועד להמריץ אותם להגיע ולנהל ברשת. הפרסום נעשה במסגרת עבודת פרילנס בפרסום יהושע TBWA</p>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="accessibility.html">הצהרת נגישות</a>
+  </footer>
+
+</body>
+</html>
